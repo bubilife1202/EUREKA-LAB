@@ -571,6 +571,152 @@ export const ELEMENTS: Record<string, Element> = {
     description: '베이킹소다라고도 불리는 흰색 가루입니다.',
     funFact: '식초와 만나면 거품을 내며 부풀어 올라요!'
   },
+
+  // === 추가 화합물 (반응 생성물) ===
+
+  Fe2O3: {
+    id: 'Fe2O3',
+    symbol: 'Fe₂O₃',
+    name: '산화철(녹)',
+    nameEn: 'Iron Oxide',
+    atomicMass: 159.69,
+    category: 'metal',
+    meltingPoint: 1838,
+    boilingPoint: 3414,
+    density: 5.24,
+    color: '#8B4513',
+    icon: '🦀',
+    rarity: 'common',
+    discoverable: false,
+    description: '철이 녹슬어 생기는 붉은 갈색 물질입니다.',
+    funFact: '오래된 자전거나 못에서 볼 수 있어요!'
+  },
+
+  MgO: {
+    id: 'MgO',
+    symbol: 'MgO',
+    name: '산화마그네슘',
+    nameEn: 'Magnesium Oxide',
+    atomicMass: 40.30,
+    category: 'metal',
+    meltingPoint: 3125,
+    boilingPoint: 3873,
+    density: 3.58,
+    color: '#FFFFFF',
+    icon: '⚪',
+    rarity: 'uncommon',
+    discoverable: false,
+    description: '마그네슘이 탈 때 만들어지는 흰색 가루입니다.',
+    funFact: '불꽃놀이의 하얀 빛을 만들어요!'
+  },
+
+  CaO: {
+    id: 'CaO',
+    symbol: 'CaO',
+    name: '산화칼슘(생석회)',
+    nameEn: 'Calcium Oxide',
+    atomicMass: 56.08,
+    category: 'metal',
+    meltingPoint: 2886,
+    boilingPoint: 3123,
+    density: 3.34,
+    color: '#F5F5DC',
+    icon: '🪨',
+    rarity: 'common',
+    discoverable: false,
+    description: '석회석을 가열하여 만든 하얀 가루입니다.',
+    funFact: '건축 재료로 많이 사용돼요!'
+  },
+
+  SO2: {
+    id: 'SO2',
+    symbol: 'SO₂',
+    name: '이산화황',
+    nameEn: 'Sulfur Dioxide',
+    atomicMass: 64.07,
+    category: 'nonmetal',
+    meltingPoint: 200,
+    boilingPoint: 263,
+    density: 0.00263,
+    color: '#E8E8E8',
+    icon: '☁️',
+    rarity: 'uncommon',
+    discoverable: false,
+    description: '황이 탈 때 나오는 자극적인 냄새의 기체입니다.',
+    funFact: '화산에서 많이 나와요!'
+  },
+
+  HCl: {
+    id: 'HCl',
+    symbol: 'HCl',
+    name: '염화수소(염산)',
+    nameEn: 'Hydrogen Chloride',
+    atomicMass: 36.46,
+    category: 'nonmetal',
+    meltingPoint: 159,
+    boilingPoint: 188,
+    density: 0.00164,
+    color: '#D4F1F4',
+    icon: '💧',
+    rarity: 'uncommon',
+    discoverable: false,
+    description: '물에 녹으면 강한 산성을 띠는 염산이 됩니다.',
+    funFact: '우리 위장에도 있어서 소화를 도와요!'
+  },
+
+  Na2O: {
+    id: 'Na2O',
+    symbol: 'Na₂O',
+    name: '산화나트륨',
+    nameEn: 'Sodium Oxide',
+    atomicMass: 61.98,
+    category: 'metal',
+    meltingPoint: 1405,
+    boilingPoint: 1950,
+    density: 2.27,
+    color: '#F0E68C',
+    icon: '🟡',
+    rarity: 'uncommon',
+    discoverable: false,
+    description: '나트륨이 산소와 결합한 화합물입니다.',
+    funFact: '유리 제조에 사용돼요!'
+  },
+
+  NO: {
+    id: 'NO',
+    symbol: 'NO',
+    name: '일산화질소',
+    nameEn: 'Nitric Oxide',
+    atomicMass: 30.01,
+    category: 'nonmetal',
+    meltingPoint: 109,
+    boilingPoint: 121,
+    density: 0.00134,
+    color: '#B0E0E6',
+    icon: '💨',
+    rarity: 'uncommon',
+    discoverable: false,
+    description: '질소와 산소가 결합한 무색의 기체입니다.',
+    funFact: '우리 몸에서 혈관을 넓히는 역할을 해요!'
+  },
+
+  CaCO3: {
+    id: 'CaCO3',
+    symbol: 'CaCO₃',
+    name: '탄산칼슘',
+    nameEn: 'Calcium Carbonate',
+    atomicMass: 100.09,
+    category: 'metal',
+    meltingPoint: 1612,
+    boilingPoint: 1171,
+    density: 2.71,
+    color: '#FFFFFF',
+    icon: '🐚',
+    rarity: 'common',
+    discoverable: false,
+    description: '석회석, 대리석, 조개껍질의 주성분입니다.',
+    funFact: '달걀 껍질도 탄산칼슘으로 이루어져 있어요!'
+  },
 }
 
 // 원소 배열로 내보내기 (편의성)
