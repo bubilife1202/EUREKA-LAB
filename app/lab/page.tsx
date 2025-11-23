@@ -148,12 +148,7 @@ export default function LabPage() {
                     key={element.id}
                     onClick={() => toggleElement(element.id)}
                     disabled={selectedElements.length === 2 && !selectedElements.includes(element.id)}
-                    className={`w-full p-4 rounded-xl border-2 transition-all duration-200
-                      ${selectedElements.includes(element.id)
-                        ? 'border-yellow-400 bg-yellow-500/30 scale-105 shadow-lg shadow-yellow-500/50'
-                        : 'border-white/30 bg-white/5 hover:bg-white/10 hover:scale-105'
-                      }
-                      disabled:opacity-30 disabled:cursor-not-allowed`}
+                    className={`w-full p-4 rounded-xl border-2 transition-all duration-200 ${selectedElements.includes(element.id) ? 'border-yellow-400 bg-yellow-500/30 scale-105 shadow-lg shadow-yellow-500/50' : 'border-white/30 bg-white/5 hover:bg-white/10 hover:scale-105'} disabled:opacity-30 disabled:cursor-not-allowed`}
                   >
                     <div className="flex items-center gap-3">
                       <span className="text-4xl">{element.icon}</span>
@@ -180,8 +175,7 @@ export default function LabPage() {
 
               <div className="flex items-center justify-center gap-8 mb-8">
                 {/* 슬롯 1 */}
-                <div className={`w-40 h-40 rounded-2xl border-4 border-dashed flex items-center justify-center
-                  ${selectedElements[0] ? 'border-yellow-400 bg-yellow-500/20' : 'border-white/30 bg-white/5'}`}>
+                <div className={`w-40 h-40 rounded-2xl border-4 border-dashed flex items-center justify-center ${selectedElements[0] ? 'border-yellow-400 bg-yellow-500/20' : 'border-white/30 bg-white/5'}`}>
                   {selectedElements[0] ? (
                     <div className="text-center">
                       <div className="text-6xl mb-2">{ELEMENTS[selectedElements[0]]?.icon}</div>
@@ -198,8 +192,7 @@ export default function LabPage() {
                 <div className="text-6xl font-bold">+</div>
 
                 {/* 슬롯 2 */}
-                <div className={`w-40 h-40 rounded-2xl border-4 border-dashed flex items-center justify-center
-                  ${selectedElements[1] ? 'border-yellow-400 bg-yellow-500/20' : 'border-white/30 bg-white/5'}`}>
+                <div className={`w-40 h-40 rounded-2xl border-4 border-dashed flex items-center justify-center ${selectedElements[1] ? 'border-yellow-400 bg-yellow-500/20' : 'border-white/30 bg-white/5'}`}>
                   {selectedElements[1] ? (
                     <div className="text-center">
                       <div className="text-6xl mb-2">{ELEMENTS[selectedElements[1]]?.icon}</div>
@@ -225,10 +218,7 @@ export default function LabPage() {
                 <button
                   onClick={performExperiment}
                   disabled={selectedElements.length !== 2 || animating}
-                  className="flex-1 py-4 bg-gradient-to-r from-pink-500 to-purple-600 hover:from-pink-600 hover:to-purple-700
-                    disabled:from-gray-600 disabled:to-gray-700 rounded-xl font-bold text-xl
-                    transition-all duration-300 hover:scale-105 disabled:scale-100 disabled:cursor-not-allowed
-                    shadow-lg hover:shadow-pink-500/50"
+                  className="flex-1 py-4 bg-gradient-to-r from-pink-500 to-purple-600 hover:from-pink-600 hover:to-purple-700 disabled:from-gray-600 disabled:to-gray-700 rounded-xl font-bold text-xl transition-all duration-300 hover:scale-105 disabled:scale-100 disabled:cursor-not-allowed shadow-lg hover:shadow-pink-500/50"
                 >
                   {animating ? '⚗️ 실험 중...' : '⚡ 반응 시작!'}
                 </button>
@@ -237,13 +227,7 @@ export default function LabPage() {
 
             {/* 결과 표시 */}
             {result && (
-              <div className={`animate-bounce-in ${
-                result.success
-                  ? 'bg-gradient-to-r from-green-500/90 to-emerald-500/90'
-                  : 'bg-gradient-to-r from-orange-500/90 to-red-500/90'
-              } backdrop-blur-lg rounded-2xl p-8 border-2 ${
-                result.success ? 'border-green-300' : 'border-orange-300'
-              } shadow-2xl`}>
+              <div className={`animate-bounce-in ${result.success ? 'bg-gradient-to-r from-green-500/90 to-emerald-500/90' : 'bg-gradient-to-r from-orange-500/90 to-red-500/90'} backdrop-blur-lg rounded-2xl p-8 border-2 ${result.success ? 'border-green-300' : 'border-orange-300'} shadow-2xl`}>
 
                 <div className="flex items-center gap-6">
                   <div className="text-8xl animate-bounce">

@@ -41,7 +41,7 @@ export const ELEMENTS: Record<string, Element> = {
     color: '#FFF4E6',
     icon: '🎈',
     rarity: 'common',
-    discoverable: true,
+    discoverable: false,
     description: '가벼워서 풍선을 띄우는 데 사용되는 비활성 기체입니다.',
     funFact: '헬륨을 마시면 목소리가 높아져요! (하지만 위험해요)'
   },
@@ -193,7 +193,7 @@ export const ELEMENTS: Record<string, Element> = {
     color: '#D5D8DC',
     icon: '🥫',
     rarity: 'common',
-    discoverable: true,
+    discoverable: false,
     description: '가볍고 부식되지 않아 캔을 만드는 데 사용됩니다.',
     funFact: '지구의 지각에서 세 번째로 많은 원소예요!'
   },
@@ -212,7 +212,7 @@ export const ELEMENTS: Record<string, Element> = {
     color: '#95A5A6',
     icon: '💻',
     rarity: 'common',
-    discoverable: true,
+    discoverable: false,
     description: '컴퓨터 칩과 유리를 만드는 준금속입니다.',
     funFact: '모래의 주성분이자 실리콘밸리의 그 실리콘이에요!'
   },
@@ -231,7 +231,7 @@ export const ELEMENTS: Record<string, Element> = {
     color: '#FF6348',
     icon: '🔥',
     rarity: 'uncommon',
-    discoverable: true,
+    discoverable: false,
     description: '어둠 속에서 빛나는 신비한 원소입니다.',
     funFact: '성냥의 머리 부분에 들어있어요!'
   },
@@ -307,7 +307,7 @@ export const ELEMENTS: Record<string, Element> = {
     color: '#DDA0DD',
     icon: '🍌',
     rarity: 'common',
-    discoverable: true,
+    discoverable: false,
     description: '바나나에 많이 들어있는 금속입니다.',
     funFact: '우리 몸의 근육이 움직이는 데 꼭 필요해요!'
   },
@@ -364,7 +364,7 @@ export const ELEMENTS: Record<string, Element> = {
     color: '#B87333',
     icon: '🪙',
     rarity: 'uncommon',
-    discoverable: true,
+    discoverable: false,
     description: '붉은색을 띠는 금속으로 전기를 잘 통합니다.',
     funFact: '10원짜리 동전은 구리로 만들어져요!'
   },
